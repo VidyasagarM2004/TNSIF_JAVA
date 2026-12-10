@@ -22,8 +22,13 @@ public class ObjectDemo_FoodItem {
 		item2.name="pizza";
 		item2.price=299;
 		item2.category="Fast Food";
+		ObjectDemo_FoodItem item3=new ObjectDemo_FoodItem();
+		item3.name="curd rice";
+		item3.price=30;
+		item3.category="helthy food";
 		item1.displayDetails();
 		item2.displayDetails();
+		item3.displayDetails();
 		
 	}
 }
